@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: cursos
+  datasource:
+    url: jdbc:mysql://localhost:3306/prueba
+    username: root
+    password: Hola
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+
+swagger:
+  project:
+    name: Gestion de Ecommerce
+    description: Backend microservicio de prueba
+    version: 1.0
+    contactName: COEXITO
+    contactEmail: email@coexito.com
